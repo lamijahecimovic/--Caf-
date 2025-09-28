@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Kameron&family=Libre+Baskerville&display=swap');
+
+
+*{
+    font-family: 'Libre Baskerville', serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+    width: .8rem;
+
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+
+}
+html::-webkit-scrollbar-thumb{
+    background: #fff;
+    border-radius: 5rem;
+
+
+}
+section{
+    padding: 2rem 7%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 7%;
+    border-bottom: var(--border);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background-color: white;
+    
+}
+.header .navbar a{
+    margin: 0 5rem;
+    font-size: 1.6rem;
+    color: black;
+    
+}
+.header .navbar a:hover{
+    color: black;
+    border-bottom: .1rem solid black;
+    padding-bottom: 1rem;
+
+}
+
+
+.slika{
+    
+    margin-top: 100px;
+    margin-left: 200px;
+    margin-right:auto;
+    align-items: center;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+   
+   
+}
+.galerija1:hover {
+    transform: scale(1.2);
+}
+
+.galerija2:hover {
+    transform: scale(1.2);
+}
+.galerija3:hover {
+    transform: scale(1.2);
+}
+.galerija4:hover {
+    transform: scale(1.2);
+}
+.galerija5:hover {
+    transform: scale(1.2);
+}
+.galerija6:hover {
+    transform: scale(1.2);
+}
+.galerija7:hover {
+    transform: scale(1.2);
+}
+.galerija8:hover {
+    transform: scale(1.2);
+}
+.galerija9:hover {
+    transform: scale(1.2);
+}
+.galerija10:hover {
+    transform: scale(1.2);
+}
+.galerija11:hover {
+    transform: scale(1.2);
+}
+.galerija12:hover {
+    transform: scale(1.2);
+}
+.galerija13:hover {
+    transform: scale(1.2);
+}
+.galerija14:hover {
+    transform: scale(1.2);
+}
+.galerija15:hover {
+    transform: scale(1.2);
+}
+.galerija1{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija2{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija3{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija4{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija5{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija6{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija7{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija8{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija9{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija10{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija11{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija12{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija13{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija14{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.galerija15{
+    height: 300px;
+    width: 300px;
+    margin: 10px;
+}
+.slika.active {
+    transform: scale(1.2);
+}
+
+
+

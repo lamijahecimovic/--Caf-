@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Kameron&family=Libre+Baskerville&display=swap');
+
+
+*{
+    font-family: 'Libre Baskerville', serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+    width: .8rem;
+
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+
+}
+html::-webkit-scrollbar-thumb{
+    background: #fff;
+    border-radius: 5rem;
+
+
+}
+section{
+    padding: 2rem 7%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 7%;
+    border-bottom: var(--border);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background-color: white;
+    
+}
+.header .navbar a{
+    margin: 0 5rem;
+    font-size: 1.6rem;
+    color: black;
+    
+}
+.header .navbar a:hover{
+    color: black;
+    border-bottom: .1rem solid black;
+    padding-bottom: 1rem;
+
+}
+
+.home{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(image/slika1home.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    
+   
+}
+.home .content{
+    max-width: 60rem;
+}
+.home .content h3{
+    font-size: 6rem;
+    text-transform: uppercase;
+    color:white; 
+    font-weight: bolder;
+    
+  
+}
+.home .content{
+    font-size: 2rem;
+    line-height: 1.8;
+    padding: 1rem 0;
+    color: #3D0C11;
+}
+
+footer{
+    background-color: white;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 50px;
+}
+.facebook,
+.instagram
+{
+ width: 30px;
+ height: 30px;
+margin-left: 20px;
+}
+
+
+
+
+
+

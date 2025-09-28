@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Kameron&family=Libre+Baskerville&display=swap');
+
+
+*{
+    font-family: 'Libre Baskerville', serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+    width: .8rem;
+
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+
+}
+html::-webkit-scrollbar-thumb{
+    background: #fff;
+    border-radius: 5rem;
+
+
+}
+section{
+    padding: 2rem 7%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 7%;
+    border-bottom: var(--border);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background-color: white;
+    
+}
+.header .navbar a{
+    margin: 0 5rem;
+    font-size: 1.6rem;
+    color: black;
+    
+}
+.header .navbar a:hover{
+    color: black;
+    border-bottom: .1rem solid black;
+    padding-bottom: 1rem;
+
+}
+
+body{
+    background-color:white;
+}
+
+
+.about .row{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    background: white;
+    flex-wrap: wrap;
+    border: solid black;
+    border-width: 2px;
+    border-radius: 80px;
+}
+.about .row .slika{
+    flex:1 1 45rem;
+    
+}
+.about .row .slika img{
+    flex:1 1 45rem;
+    width: 100%;
+    border-bottom-left-radius: 80px;
+    border-top-left-radius: 80px;
+}
+.about .row .sadrzaj{
+    flex:1 1 45rem;
+    padding: 2rem;
+}
+.about .row .sadrzaj h3{
+    font-size: 3rem;
+    color: black;
+    text-align: center;
+}
+.about .row .sadrzaj p{
+    font-size: 1.6rem;
+    color: black;
+    padding: 1rem 0;
+    line-height: 1.8;
+}

@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Kameron&family=Libre+Baskerville&display=swap');
+
+
+*{
+    font-family: 'Libre Baskerville', serif;
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+    text-transform: none;
+    transition: .2s linear;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-padding-top: 9rem;
+    scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+    width: .8rem;
+
+}
+html::-webkit-scrollbar-track{
+    background: transparent;
+
+}
+html::-webkit-scrollbar-thumb{
+    background: #fff;
+    border-radius: 5rem;
+
+
+}
+section{
+    padding: 2rem 7%;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3rem 7%;
+    border-bottom: var(--border);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background-color: white;
+    
+}
+.header .navbar a{
+    margin: 0 5rem;
+    font-size: 1.6rem;
+    color: black;
+    
+}
+.header .navbar a:hover{
+    color: black;
+    border-bottom: .1rem solid black;
+    padding-bottom: 1rem;
+
+}
+
+.menu{
+    width: 50%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 100px;
+    text-align: center;   
+    
+ 
+}
+
+.body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: url(image/slika1home.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+   
+   
+    
+   
+    
+   
+}
+
+.menu .naslov{
+    padding: 20px;
+    
+}
+.okus{
+    text-align: left;
+    width: 49%;
+    
+}
+.cijena{
+    text-align: right;
+    width: 49%;
+}
+.item p{
+    display: inline-block;
+    font-size: 1.5rem;
+
+}
+.menu hr {
+    border: 1px solid #000;
+    margin-top: 0;
+}
+.icon,
+.drinks,
+.cake,
+.wafle{
+    width: 50px;
+    height: 50px;
+   
+    
+}
